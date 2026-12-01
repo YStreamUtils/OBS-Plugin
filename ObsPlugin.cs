@@ -4,7 +4,7 @@ using OBSWebsocketDotNet;
 
 [assembly: PluginManifest(
     "OBSPlugin", 
-    "v1.0.15", 
+    "v1.2.1", 
     "The official YStreamUtils OBS Integrations",
     "YStreamUtils",
     "OBS-Plugin",
